@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Return to BareTake</title>
+</head>
+<body>
+<p>You can return to BareTake.</p>
+<script>
+const next = new URL("baretake://instagram");
+next.search = location.search;
+location.replace(next.toString());
+</script>
+</body>
+</html>
